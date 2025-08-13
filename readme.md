@@ -14,9 +14,10 @@ Each team received data representing the contributions of individual dipoles. Th
 Teams explored various optimization techniques, including global search algorithms, gradient-based methods, and parallel processing, to balance performance and safety.
 
 ## Results
+
 Seven teams participated, each employing unique optimization strategies such as gradient descent and genetic algorithms. All teams improved the cost function values, with the best achieving up to **65% improvement** for B1+ homogeneity and up to **430% improvement** for the SAR-constrained task.  
 Our team was awarded **second place** in the competition.
------
+
 
 # Hackathon 
 ### Spring School on *Physics Informed Machine Learning for Medical Sciences*
